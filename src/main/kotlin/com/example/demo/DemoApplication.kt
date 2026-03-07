@@ -9,7 +9,9 @@ import org.springframework.web.bind.annotation.RestController
 @RestController
 class DemoApplication {
 	@GetMapping(path = ["/"])
-	fun greet() : String = "Hello World!"
+	fun greet() : String {
+		return "Hello World!"
+	}
 }
 
 fun main(args: Array<String>) {
